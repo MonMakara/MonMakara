@@ -1,4 +1,4 @@
-# Hi, I'm Mon Makara👋
+# Hello, I'm Mon Makara👋
 
 🎓 **Data Science & Engineering Student** at **Royal University of Phnom Penh**  
 🤖 Exploring and building practical **Machine Learning, Deep Learning, and Computer Vision** projects  
