@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Mon Makara Banner" />
+<img src="https://raw.githubusercontent.com/MonMakara/MonMakara/main/banner.svg" width="100%" alt="Mon Makara Banner" />
 
 <h3>Building practical, reproducible Machine Learning, Deep Learning & Computer Vision projects</h3>
 
@@ -16,22 +16,28 @@
 
 ## ✨ About Me
 
-I'm **Mon Makara**, a **Data Science & Engineering** student at the **Royal University of Phnom Penh**. I use GitHub to build end-to-end AI/ML projects, sharpen my engineering skills through real experiments, and share clean, reproducible open-source work for others to learn from and reuse.
+I'm **Mon Makara**, a Year 3 **Data Science & Engineering** student at the **Royal University of Phnom Penh (RUPP)**. I use GitHub to build end-to-end AI/ML projects, sharpen my engineering skills through real experiments, and share clean, reproducible open-source work that others can learn from or reuse.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="52%" valign="top">
       <b>🎓 Education</b><br/><br/>
       <b>B.S. in Data Science & Engineering</b><br/>
-      <i>Royal University of Phnom Penh</i><br/><br/>
-      Focus areas: Machine Learning, Deep Learning, Computer Vision, Statistics, and Data Engineering.
+      <i>Royal University of Phnom Penh (Year 3)</i><br/><br/>
+      <b>Key Coursework:</b><br/>
+      • Applied Machine Learning, Predictive Analytics & Data Mining<br/>
+      • Time Series Analysis, Simulation & Decision Analytics<br/>
+      • Data Structures & Algorithms (I & II), Software Engineering<br/>
+      • Relational SQL & NoSQL Databases, Web App Dev for Data Science<br/>
+      • Linear Algebra (I & II), Probability & Statistics, Discrete Math<br/>
+      • Data Science for Smart Agriculture
     </td>
-    <td width="50%" valign="top">
+    <td width="48%" valign="top">
       <b>🧭 Focus & Roadmap</b><br/><br/>
-      ✅ <b>Traditional ML</b> — Pipelines, CV, distribution shift<br/>
-      ✅ <b>Deep Learning & CV</b> — PyTorch, YOLO, TrOCR<br/>
-      🔄 <b>Unsupervised & NLP</b> — Clustering, Khmer NLP<br/>
-      🚀 <b>GenAI & MLOps</b> — Local RAG, APIs, ML workflows
+      ✅ <b>Traditional ML</b> — Preprocessing pipelines, CV, distribution shift analysis<br/><br/>
+      ✅ <b>Deep Learning & CV</b> — PyTorch CNNs, Transfer Learning, YOLO Detection, TrOCR<br/><br/>
+      🔄 <b>Unsupervised, Time Series & NLP</b> — Clustering, forecasting, Khmer NLP<br/><br/>
+      🚀 <b>GenAI & MLOps</b> — Local RAG assistants, FastAPI model serving, ML workflows
     </td>
   </tr>
 </table>
@@ -101,14 +107,13 @@ I'm **Mon Makara**, a **Data Science & Engineering** student at the **Royal Univ
 
 <div align="center">
 
-**Core & Environments**  
+**Languages & Databases**  
 ![Python](https://img.shields.io/badge/Python-0F2027?style=for-the-badge&logo=python&logoColor=3776AB)
-![Jupyter](https://img.shields.io/badge/Jupyter-0F2027?style=for-the-badge&logo=jupyter&logoColor=F37626)
-![Linux](https://img.shields.io/badge/Linux-0F2027?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-0F2027?style=for-the-badge&logo=git&logoColor=F05032)
-![Conda](https://img.shields.io/badge/Miniforge%20%2F%20Conda-0F2027?style=for-the-badge&logo=anaconda&logoColor=44A833)
+![C++](https://img.shields.io/badge/C%2B%2B-0F2027?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![SQL](https://img.shields.io/badge/SQL-0F2027?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![NoSQL](https://img.shields.io/badge/NoSQL-0F2027?style=for-the-badge&logo=mongodb&logoColor=47A248)
 
-**Machine Learning & Data**  
+**Machine Learning & Data Science**  
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0F2027?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
 ![Pandas](https://img.shields.io/badge/Pandas-0F2027?style=for-the-badge&logo=pandas&logoColor=FFFFFF)
 ![NumPy](https://img.shields.io/badge/NumPy-0F2027?style=for-the-badge&logo=numpy&logoColor=4DABCF)
@@ -122,15 +127,12 @@ I'm **Mon Makara**, a **Data Science & Engineering** student at the **Royal Univ
 ![OpenCV](https://img.shields.io/badge/OpenCV-0F2027?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
 ![CUDA](https://img.shields.io/badge/NVIDIA%20CUDA-0F2027?style=for-the-badge&logo=nvidia&logoColor=76B900)
 
-</div>
+**Tools & Environments**  
+![Jupyter](https://img.shields.io/badge/Jupyter-0F2027?style=for-the-badge&logo=jupyter&logoColor=F37626)
+![Linux](https://img.shields.io/badge/Linux-0F2027?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Git](https://img.shields.io/badge/Git-0F2027?style=for-the-badge&logo=git&logoColor=F05032)
+![Conda](https://img.shields.io/badge/Miniforge%20%2F%20Conda-0F2027?style=for-the-badge&logo=anaconda&logoColor=44A833)
 
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MonMakara&show_icons=true&theme=transparent&hide_border=true&title_color=2C5364&icon_color=0969DA&text_color=6E7781" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MonMakara&layout=compact&theme=transparent&hide_border=true&title_color=2C5364&text_color=6E7781" alt="Top Languages" />
 </div>
 
 ---
