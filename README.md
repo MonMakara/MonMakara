@@ -67,7 +67,7 @@ I'm a university student passionate about Data Science, Machine Learning, and AI
 Feel free to reach out for **open-source collaboration**, **project discussions**, or connecting with fellow developers and ML enthusiasts!
 
 [![Email](https://img.shields.io/badge/Email-makaramun2%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:makaramun2@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/your-linkedin-username](https://www.linkedin.com/in/mon-makara-70b951367/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mon-makara-70b951367/)
 [![GitHub](https://img.shields.io/badge/GitHub-MonMakara-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MonMakara)
 
 ---
