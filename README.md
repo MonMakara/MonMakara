@@ -1,7 +1,52 @@
 <div align="center">
 
 <!-- Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Mon%20Makara&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%26%20Engineering%20%E2%80%A2%20Royal%20University%20of%20Phnom%20Penh&descAlignY=62&descSize=16" width="100%" />
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2027" />
+      <stop offset="50%" stop-color="#203A43" />
+      <stop offset="100%" stop-color="#2C5364" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.20" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Gradient Background -->
+  <rect width="1200" height="220" rx="16" fill="url(#bg)" />
+
+  <!-- Subtle Decorative Wave -->
+  <path d="M0 165 C 240 120, 420 215, 700 160 C 920 118, 1080 185, 1200 150 L 1200 220 L 0 220 Z" fill="url(#accent)" />
+
+  <!-- Subtle Neural-Network Nodes (Left & Right) -->
+  <g stroke="#7DD3FC" stroke-opacity="0.22" stroke-width="1.5">
+    <line x1="90" y1="55" x2="175" y2="95" />
+    <line x1="175" y1="95" x2="115" y2="155" />
+    <line x1="90" y1="55" x2="115" y2="155" />
+    <line x1="1030" y1="65" x2="1115" y2="105" />
+    <line x1="1115" y1="105" x2="1055" y2="160" />
+    <line x1="1030" y1="65" x2="1055" y2="160" />
+  </g>
+  <g fill="#7DD3FC" fill-opacity="0.45">
+    <circle cx="90" cy="55" r="4.5" />
+    <circle cx="175" cy="95" r="4" />
+    <circle cx="115" cy="155" r="3.5" />
+    <circle cx="1030" cy="65" r="4" />
+    <circle cx="1115" cy="105" r="4.5" />
+    <circle cx="1055" cy="160" r="3.5" />
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="600" y="102" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="1">
+    Mon Makara
+  </text>
+  <text x="600" y="142" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">
+    Data Science &amp; Engineering  •  Royal University of Phnom Penh
+  </text>
+</svg>
 
 <h3>Building practical, reproducible Machine Learning, Deep Learning & Computer Vision projects</h3>
 
