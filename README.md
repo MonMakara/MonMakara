@@ -1,75 +1,148 @@
-# Hello, I'm Mon Makara👋
+<div align="center">
 
-🎓 **Data Science & Engineering Student** at **Royal University of Phnom Penh**  
-🤖 Exploring and building practical **Machine Learning, Deep Learning, and Computer Vision** projects  
-🌍 Sharing clean, reproducible open-source work for learning and real-world problem solving
+<!-- Header Wave Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Mon%20Makara&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%26%20Engineering%20%E2%80%A2%20Royal%20University%20of%20Phnom%20Penh&descAlignY=62&descSize=16" width="100%" />
+
+<h3>Building practical, reproducible Machine Learning, Deep Learning & Computer Vision projects</h3>
+
+<p>
+  <a href="mailto:makaramun2@gmail.com">
+    <img src="https://img.shields.io/badge/Email-makaramun2%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/mon-makara-70b951367/">
+    <img src="https://img.shields.io/badge/LinkedIn-Mon%20Makara-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/MonMakara">
+    <img src="https://img.shields.io/badge/GitHub-MonMakara-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+</div>
 
 ---
 
-## 🎯 About & Purpose
+## ✨ About Me
 
-I'm a university student passionate about Data Science, Machine Learning, and AI engineering. I use this GitHub space to build end-to-end projects, strengthen my skills through hands-on experimentation, and share clear, reproducible code that others can learn from or build upon.
+I'm **Mon Makara**, a **Data Science & Engineering** student at the **Royal University of Phnom Penh**. I use GitHub to build end-to-end AI/ML projects, sharpen my engineering skills through real experiments, and share clean, reproducible open-source work for others to learn from and reuse.
 
-**Areas I'm exploring and building in:**
-- ✅ **Traditional Machine Learning** — Data cleaning, preprocessing pipelines, cross-validation, feature importance, distribution shift analysis
-- ✅ **Deep Learning & Computer Vision** — PyTorch CNNs, Transfer Learning, YOLO Object Detection, Transformer OCR
-- 🔄 **Unsupervised Learning & NLP** — Customer segmentation, sentiment analysis, and Khmer NLP
-- 🚀 **Generative AI & MLOps** — Local RAG systems, model deployment APIs, and automated ML workflows
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🎓 Education</b><br/><br/>
+      <b>B.S. in Data Science & Engineering</b><br/>
+      <i>Royal University of Phnom Penh</i><br/><br/>
+      Focus areas: Machine Learning, Deep Learning, Computer Vision, Statistics, and Data Engineering.
+    </td>
+    <td width="50%" valign="top">
+      <b>🧭 Focus & Roadmap</b><br/><br/>
+      ✅ <b>Traditional ML</b> — Pipelines, CV, distribution shift<br/>
+      ✅ <b>Deep Learning & CV</b> — PyTorch, YOLO, TrOCR<br/>
+      🔄 <b>Unsupervised & NLP</b> — Clustering, Khmer NLP<br/>
+      🚀 <b>GenAI & MLOps</b> — Local RAG, APIs, ML workflows
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Domain | Highlights & Results | Tech Stack |
-|---|---|---|---|
-| **[LicensePlate-Detection-Recognition](https://github.com/MonMakara/LicensePlate-Detection-Recognition)** | Computer Vision · OCR | Two-stage local Cambodian license plate detector (`YOLOv8s`: **1.0000 mAP@50**, **0.9610 mAP@50-95**) + fine-tuned **TrOCR** plate-number reader (**97.96% exact match**, **99.73% character accuracy**) | PyTorch, Ultralytics YOLO, Transformers, OpenCV, EasyOCR |
-| **[Fruits-Classification](https://github.com/MonMakara/Fruits-Classification)** | Deep Learning · CV | 5-class fruit classifier comparing a custom PyTorch CNN against fine-tuned **ResNet18** and **MobileNetV2** (**95.00% test accuracy**, **0.9501 Macro F1**) with MD5 duplicate leakage detection | PyTorch, Torchvision, Scikit-learn, Pillow |
-| **[Customer-Churn-Prediction](https://github.com/MonMakara/Customer-Churn-Prediction)** | Traditional ML | Binary churn classification across 505k subscription records; diagnosed train-test distribution shift and trained **HistGradientBoosting** (**93.55% test accuracy**, **0.9335 Macro F1**) | Scikit-learn, Pandas, Seaborn, Joblib |
-| **[Heart-Disease-Prediction](https://github.com/MonMakara/Heart-Disease-Prediction)** | Traditional ML | Compared 7 classifiers with leak-free pipelines and permutation importance after deduplication (**88.52% test accuracy**, **0.8851 Macro F1** with Logistic Regression) | Scikit-learn, Pandas, Matplotlib |
-| **[Student_Performance_Prediction](https://github.com/MonMakara/Student_Performance_Prediction)** | Traditional ML | Combined regression (**Linear Regression**, RMSE **4.22**) and classification (**SVM**, **77.00% accuracy**) pipelines with 5-fold cross-validation | Scikit-learn, Pandas, Seaborn |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚗 <a href="https://github.com/MonMakara/LicensePlate-Detection-Recognition">LicensePlate-Detection-Recognition</a></h3>
+      <p>Two-stage local Cambodian license plate detector (<b>YOLOv8s</b>) + fine-tuned <b>TrOCR</b> plate-number reader that ignores Khmer/English province text.</p>
+      <p>
+        <img src="https://img.shields.io/badge/mAP@50-1.0000-2EA043?style=flat-square" />
+        <img src="https://img.shields.io/badge/OCR%20Exact%20Match-97.96%25-0969DA?style=flat-square" />
+        <img src="https://img.shields.io/badge/Char%20Acc-99.73%25-8250DF?style=flat-square" />
+      </p>
+      <sub>PyTorch • Ultralytics YOLO • Transformers • OpenCV • EasyOCR</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍓 <a href="https://github.com/MonMakara/Fruits-Classification">Fruits-Classification</a></h3>
+      <p>5-class fruit image classifier comparing a custom PyTorch CNN against fine-tuned <b>ResNet18</b> & <b>MobileNetV2</b>, with MD5 duplicate leakage removal.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Test%20Accuracy-95.00%25-2EA043?style=flat-square" />
+        <img src="https://img.shields.io/badge/Macro%20F1-0.9501-0969DA?style=flat-square" />
+      </p>
+      <sub>PyTorch • Torchvision • Scikit-learn • Pillow</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📉 <a href="https://github.com/MonMakara/Customer-Churn-Prediction">Customer-Churn-Prediction</a></h3>
+      <p>Binary churn modeling on 505k subscription records; diagnosed train-test distribution shift and trained <b>HistGradientBoosting</b> on a stratified split.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Test%20Accuracy-93.55%25-2EA043?style=flat-square" />
+        <img src="https://img.shields.io/badge/Macro%20F1-0.9335-0969DA?style=flat-square" />
+      </p>
+      <sub>Scikit-learn • Pandas • Seaborn • Joblib</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>❤️ <a href="https://github.com/MonMakara/Heart-Disease-Prediction">Heart-Disease-Prediction</a></h3>
+      <p>Compared 7 classifiers with leak-free pipelines and permutation importance after removing 723 duplicate records (best: <b>Logistic Regression</b>).</p>
+      <p>
+        <img src="https://img.shields.io/badge/Test%20Accuracy-88.52%25-2EA043?style=flat-square" />
+        <img src="https://img.shields.io/badge/Macro%20F1-0.8851-0969DA?style=flat-square" />
+      </p>
+      <sub>Scikit-learn • Pandas • Matplotlib • Seaborn</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🎓 <a href="https://github.com/MonMakara/Student_Performance_Prediction">Student_Performance_Prediction</a></h3>
+      <p>Dual regression (<b>Linear Regression</b>) and classification (<b>SVM</b>) workflows with 5-fold cross-validation and permutation feature importance.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Regression%20RMSE-4.22-0969DA?style=flat-square" />
+        <img src="https://img.shields.io/badge/Classification%20Acc-77.00%25-2EA043?style=flat-square" />
+      </p>
+      <sub>Scikit-learn • Pandas • Seaborn • Joblib</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🛠️ Skills & Tools
+## 🛠️ Tech Stack
 
-**Languages & Environments**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Conda](https://img.shields.io/badge/Miniforge%20%2F%20Conda-44A833?style=flat-square&logo=anaconda&logoColor=white)
+<div align="center">
 
-**Machine Learning & Data Analysis**  
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+**Core & Environments**  
+![Python](https://img.shields.io/badge/Python-0F2027?style=for-the-badge&logo=python&logoColor=3776AB)
+![Jupyter](https://img.shields.io/badge/Jupyter-0F2027?style=for-the-badge&logo=jupyter&logoColor=F37626)
+![Linux](https://img.shields.io/badge/Linux-0F2027?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Git](https://img.shields.io/badge/Git-0F2027?style=for-the-badge&logo=git&logoColor=F05032)
+![Conda](https://img.shields.io/badge/Miniforge%20%2F%20Conda-0F2027?style=for-the-badge&logo=anaconda&logoColor=44A833)
+
+**Machine Learning & Data**  
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0F2027?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![Pandas](https://img.shields.io/badge/Pandas-0F2027?style=for-the-badge&logo=pandas&logoColor=FFFFFF)
+![NumPy](https://img.shields.io/badge/NumPy-0F2027?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0F2027?style=for-the-badge&logo=plotly&logoColor=4C72B0)
+![Seaborn](https://img.shields.io/badge/Seaborn-0F2027?style=for-the-badge&logoColor=4C72B0)
 
 **Deep Learning & Computer Vision**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face%20Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-00FFFF?style=flat-square&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![CUDA](https://img.shields.io/badge/NVIDIA%20CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-0F2027?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![Hugging Face](https://img.shields.io/badge/Transformers-0F2027?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![Ultralytics](https://img.shields.io/badge/Ultralytics%20YOLO-0F2027?style=for-the-badge&logo=yolo&logoColor=00FFFF)
+![OpenCV](https://img.shields.io/badge/OpenCV-0F2027?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
+![CUDA](https://img.shields.io/badge/NVIDIA%20CUDA-0F2027?style=for-the-badge&logo=nvidia&logoColor=76B900)
+
+</div>
 
 ---
 
-## 📚 Education
+## 📊 GitHub Activity
 
-- **B.S. in Data Science and Engineering** — *Royal University of Phnom Penh*
-  - Focus Areas: Machine Learning, Deep Learning, Computer Vision, Statistics, and Data Engineering
-
----
-
-## 📫 Contact & Connect
-
-Feel free to reach out for **open-source collaboration**, **project discussions**, or connecting with fellow developers and ML enthusiasts!
-
-[![Email](https://img.shields.io/badge/Email-makaramun2%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:makaramun2@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mon-makara-70b951367/)
-[![GitHub](https://img.shields.io/badge/GitHub-MonMakara-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MonMakara)
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MonMakara&show_icons=true&theme=transparent&hide_border=true&title_color=2C5364&icon_color=0969DA&text_color=6E7781" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MonMakara&layout=compact&theme=transparent&hide_border=true&title_color=2C5364&text_color=6E7781" alt="Top Languages" />
+</div>
 
 ---
 
-*⭐️ Feel free to explore my repositories, reuse the code, or open an issue with feedback!*
+<div align="center">
+  <p>💬 Always happy to connect, collaborate on open-source ML projects, or exchange ideas!</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=90&section=footer" width="100%" />
+</div>
